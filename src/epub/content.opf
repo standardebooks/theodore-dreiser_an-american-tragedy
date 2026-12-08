@@ -31,18 +31,18 @@
 		<dc:title id="title">An American Tragedy</dc:title>
 		<meta property="file-as" refines="#title">American Tragedy, An</meta>
 		<dc:subject id="subject-1">Triangles (Interpersonal relations)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Trials (Murder)--Fiction</dc:subject>
-		<dc:subject id="subject-3">Social classes--Fiction</dc:subject>
-		<dc:subject id="subject-4">Young men--Fiction</dc:subject>
-		<dc:subject id="subject-5">New York (State)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008112615</meta>
+		<dc:subject id="subject-2">Trials (Murder)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008112616</meta>
+		<dc:subject id="subject-3">Social classes--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008111427</meta>
+		<dc:subject id="subject-4">Young men--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008114024</meta>
+		<dc:subject id="subject-5">New York (State)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008108411</meta>
 		<meta property="schema:genre">Fiction</meta>
